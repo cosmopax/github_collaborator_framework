@@ -1,0 +1,10 @@
+VISION.md
+ROADMAP.md
+LOG.md
+AGENTS.md
+.github/copilot-instructions.md
+.gemini/styleguide.md
+.gemini/config.yaml
+README.md
+CONTRIBUTING.md
+CODEOWNERS
